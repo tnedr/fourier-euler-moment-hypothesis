@@ -12,8 +12,8 @@ This has been open for all $k \geq 3$ since Conrey–Farmer–Keating–Rubinste
 
 ## Paper
 
-- **Preprint:** [Zenodo, DOI: 10.5281/zenodo.19143800](https://zenodo.org/records/19143800)
-- **Author:** Tamás Nagy, Ph.D. — [ORCID 0009-0003-0133-7672](https://orcid.org/0009-0003-0133-7672)
+- **Preprint:** [Zenodo (concept DOI: 10.5281/zenodo.19143799)](https://doi.org/10.5281/zenodo.19143799)
+- **Author:** Tamás Nagy, Ph.D. — [ORCID 0009-0004-8079-4679](https://orcid.org/0009-0004-8079-4679)
 
 ## Lean 4 Formalization
 
@@ -64,8 +64,8 @@ Runs in ~6 seconds. Tests:
   author  = {Nagy, Tam{\'a}s},
   title   = {The Fourier-Euler Product and the Moment Hypothesis for the Riemann Zeta Function},
   year    = {2026},
-  doi     = {10.5281/zenodo.19143800},
-  url     = {https://zenodo.org/records/19143800}
+  doi     = {10.5281/zenodo.19143799},
+  url     = {https://doi.org/10.5281/zenodo.19143799}
 }
 ```
 
